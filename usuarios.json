@@ -1,0 +1,252 @@
+[
+  {
+    "codigo": "U001",
+    "correo": "usuario1@correo.com",
+    "clave": "clave001"
+  },
+  {
+    "codigo": "U002",
+    "correo": "usuario2@correo.com",
+    "clave": "clave002"
+  },
+  {
+    "codigo": "U003",
+    "correo": "usuario3@correo.com",
+    "clave": "clave003"
+  },
+  {
+    "codigo": "U004",
+    "correo": "usuario4@correo.com",
+    "clave": "clave004"
+  },
+  {
+    "codigo": "U005",
+    "correo": "usuario5@correo.com",
+    "clave": "clave005"
+  },
+  {
+    "codigo": "U006",
+    "correo": "usuario6@correo.com",
+    "clave": "clave006"
+  },
+  {
+    "codigo": "U007",
+    "correo": "usuario7@correo.com",
+    "clave": "clave007"
+  },
+  {
+    "codigo": "U008",
+    "correo": "usuario8@correo.com",
+    "clave": "clave008"
+  },
+  {
+    "codigo": "U009",
+    "correo": "usuario9@correo.com",
+    "clave": "clave009"
+  },
+  {
+    "codigo": "U010",
+    "correo": "usuario10@correo.com",
+    "clave": "clave010"
+  },
+  {
+    "codigo": "U011",
+    "correo": "usuario11@correo.com",
+    "clave": "clave011"
+  },
+  {
+    "codigo": "U012",
+    "correo": "usuario12@correo.com",
+    "clave": "clave012"
+  },
+  {
+    "codigo": "U013",
+    "correo": "usuario13@correo.com",
+    "clave": "clave013"
+  },
+  {
+    "codigo": "U014",
+    "correo": "usuario14@correo.com",
+    "clave": "clave014"
+  },
+  {
+    "codigo": "U015",
+    "correo": "usuario15@correo.com",
+    "clave": "clave015"
+  },
+  {
+    "codigo": "U016",
+    "correo": "usuario16@correo.com",
+    "clave": "clave016"
+  },
+  {
+    "codigo": "U017",
+    "correo": "usuario17@correo.com",
+    "clave": "clave017"
+  },
+  {
+    "codigo": "U018",
+    "correo": "usuario18@correo.com",
+    "clave": "clave018"
+  },
+  {
+    "codigo": "U019",
+    "correo": "usuario19@correo.com",
+    "clave": "clave019"
+  },
+  {
+    "codigo": "U020",
+    "correo": "usuario20@correo.com",
+    "clave": "clave020"
+  },
+  {
+    "codigo": "U021",
+    "correo": "usuario21@correo.com",
+    "clave": "clave021"
+  },
+  {
+    "codigo": "U022",
+    "correo": "usuario22@correo.com",
+    "clave": "clave022"
+  },
+  {
+    "codigo": "U023",
+    "correo": "usuario23@correo.com",
+    "clave": "clave023"
+  },
+  {
+    "codigo": "U024",
+    "correo": "usuario24@correo.com",
+    "clave": "clave024"
+  },
+  {
+    "codigo": "U025",
+    "correo": "usuario25@correo.com",
+    "clave": "clave025"
+  },
+  {
+    "codigo": "U026",
+    "correo": "usuario26@correo.com",
+    "clave": "clave026"
+  },
+  {
+    "codigo": "U027",
+    "correo": "usuario27@correo.com",
+    "clave": "clave027"
+  },
+  {
+    "codigo": "U028",
+    "correo": "usuario28@correo.com",
+    "clave": "clave028"
+  },
+  {
+    "codigo": "U029",
+    "correo": "usuario29@correo.com",
+    "clave": "clave029"
+  },
+  {
+    "codigo": "U030",
+    "correo": "usuario30@correo.com",
+    "clave": "clave030"
+  },
+  {
+    "codigo": "U031",
+    "correo": "usuario31@correo.com",
+    "clave": "clave031"
+  },
+  {
+    "codigo": "U032",
+    "correo": "usuario32@correo.com",
+    "clave": "clave032"
+  },
+  {
+    "codigo": "U033",
+    "correo": "usuario33@correo.com",
+    "clave": "clave033"
+  },
+  {
+    "codigo": "U034",
+    "correo": "usuario34@correo.com",
+    "clave": "clave034"
+  },
+  {
+    "codigo": "U035",
+    "correo": "usuario35@correo.com",
+    "clave": "clave035"
+  },
+  {
+    "codigo": "U036",
+    "correo": "usuario36@correo.com",
+    "clave": "clave036"
+  },
+  {
+    "codigo": "U037",
+    "correo": "usuario37@correo.com",
+    "clave": "clave037"
+  },
+  {
+    "codigo": "U038",
+    "correo": "usuario38@correo.com",
+    "clave": "clave038"
+  },
+  {
+    "codigo": "U039",
+    "correo": "usuario39@correo.com",
+    "clave": "clave039"
+  },
+  {
+    "codigo": "U040",
+    "correo": "usuario40@correo.com",
+    "clave": "clave040"
+  },
+  {
+    "codigo": "U041",
+    "correo": "usuario41@correo.com",
+    "clave": "clave041"
+  },
+  {
+    "codigo": "U042",
+    "correo": "usuario42@correo.com",
+    "clave": "clave042"
+  },
+  {
+    "codigo": "U043",
+    "correo": "usuario43@correo.com",
+    "clave": "clave043"
+  },
+  {
+    "codigo": "U044",
+    "correo": "usuario44@correo.com",
+    "clave": "clave044"
+  },
+  {
+    "codigo": "U045",
+    "correo": "usuario45@correo.com",
+    "clave": "clave045"
+  },
+  {
+    "codigo": "U046",
+    "correo": "usuario46@correo.com",
+    "clave": "clave046"
+  },
+  {
+    "codigo": "U047",
+    "correo": "usuario47@correo.com",
+    "clave": "clave047"
+  },
+  {
+    "codigo": "U048",
+    "correo": "usuario48@correo.com",
+    "clave": "clave048"
+  },
+  {
+    "codigo": "U049",
+    "correo": "usuario49@correo.com",
+    "clave": "clave049"
+  },
+  {
+    "codigo": "U050",
+    "correo": "usuario50@correo.com",
+    "clave": "clave050"
+  }
+]
