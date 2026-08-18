@@ -1,0 +1,12 @@
+# Requisitos de Python
+# ====================
+# Instala con: pip install -r requirements.txt
+
+# Hugging Face Hub - Para acceder a modelos e InferenceClient
+huggingface-hub>=0.20.0
+
+# Python-dotenv - Para cargar variables de entorno desde .env
+python-dotenv>=1.0.0
+
+# Requests - Para peticiones HTTP (generalmente ya incluido)
+requests>=2.31.0
